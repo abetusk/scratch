@@ -7,3 +7,5 @@ AI Project Ideas
   - pan-pan like combination and other lock and key puzzles
 * chaos chef (AR overcooked)
 * AR set (set game)
+* AR pistol whip (?)
+* AR beat saber
