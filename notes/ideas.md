@@ -22,6 +22,7 @@
   - Narcisocial parassistic infinity chamber
 * Not meow later, meow now
 * The abject hypocrisy of beautiful minds
+* Born eldritch yesterday
 
 ---
 
