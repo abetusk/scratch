@@ -153,6 +153,12 @@
 * "new liver, same eagles" (prometheus) ([src](https://x.com/CSMFHT/status/1848670439507156996))
 * "Do what you love" is not aspirational, it's a warning
 * Miracles should be terryfying
+* Every angel is terrifying. (Rilke)
+* ... beauty is nothing but the beginning of terror ... (Rilke)
+* Perhaps all the dragons of our lives are princesses who are only waiting to see us, just once, beautiful and brave. Perhaps everything terrible is, at its deepest, something helpless that wants our help. (Rilke)
+* The gate to heaven is terrifying
+* The ladder to heaven is terrifying
+* The eternal silence of these infinite spaces terrifies me. (pascal)
 
 
 ---
