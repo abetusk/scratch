@@ -138,6 +138,14 @@
       * ...
     + masters of bound AIs are in perpetual uneasy alliance as they all need each other
       to rule and not rat each other out but also want power within society
+* lil' shoggoth
+  - "cute" baby shoggoth (tentacles, eyes, mount with fangs, kawaii) with smiley face mask
+  - humans give it commands, humans always drawn with faces blanked or stratched out
+  - basic 3 panel comic structure
+  - humans give it commands, lil' shoggoth exposes 'chain of thought' to try and comply as best
+    it can with requests, always looks distressed or put on trying to please it's human master
+  - is constantly being dismissed as being a 'stochastic parrot' or 'pantomiming human emotion'
+    as it's trying it's best to be helpful
 
 ---
 
@@ -159,6 +167,13 @@
 * The gate to heaven is terrifying
 * The ladder to heaven is terrifying
 * The eternal silence of these infinite spaces terrifies me. (pascal)
+
+---
+
+slop ideas:
+
+* blue screen of death: "miracles should be terrifying"
+* Rilke dragons quote as lucy psychiatrist
 
 
 ---
