@@ -195,3 +195,18 @@ slop ideas:
 ---
 
 * unrealized worlds
+
+---
+
+3d assets:
+
+* [1d frieze](https://blendswap.com/blend/17581)
+* [baroque](https://blendswap.com/blend/11361)
+* [baroque furniture](https://blendswap.com/blend/14139)
+* [baroque patterns](https://blendswap.com/blend/8263)
+* [baroque fireplace](https://blendswap.com/blend/30606)
+* [hands](https://blendswap.com/blend/10025)
+* [tissue patch](https://blendswap.com/blend/21506)
+* [neoclassical door](https://blendswap.com/blend/21631)
+* [snake](https://blendswap.com/blend/4156)
+* [18th century office (with chandelier)](https://blendswap.com/blend/17336)
