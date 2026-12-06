@@ -168,6 +168,9 @@
 * The gate to heaven is terrifying
 * The ladder to heaven is terrifying
 * The eternal silence of these infinite spaces terrifies me. (pascal)
+* No one holds the keys to heaven, not even god
+* reach heaven by violence
+  - defy god, reach heaven through virtue
 
 ---
 
