@@ -178,6 +178,7 @@ slop ideas:
 
 * blue screen of death: "miracles should be terrifying"
 * Rilke dragons quote as lucy psychiatrist
+* venus de milo with skeleton arms
 
 
 ---
