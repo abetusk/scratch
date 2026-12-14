@@ -180,6 +180,19 @@ slop ideas:
 * Rilke dragons quote as lucy psychiatrist
 * venus de milo with skeleton arms
 
+---
+
+wearable:
+
+* flowering mechanism
+* butterfly
+* plug (up/down)
+* eye (2 dof eye, 1 dof eyelid)
+* snake
+  - magnet driver
+  - wheels on snake body
+  - captured snake body
+
 
 ---
 
